@@ -28,21 +28,27 @@
       <tbody>
         <tr><td>Correo electrónico</td><td>Crear tu cuenta y enviarte el enlace de acceso. No se usa para publicidad ni boletines.</td></tr>
         <tr><td>País, idioma y plataformas que tienes contratadas</td><td>Mostrar dónde ver cada título en tu país y priorizar lo que está en tus plataformas.</td></tr>
-        <tr><td>Notas (1 a 10), «me gusta», títulos descartados, gustos de géneros y dirección indicados en la encuesta inicial</td><td>Calcular tus recomendaciones.</td></tr>
+        <tr><td>Notas (1 a 10), «me gusta» y «no me gusta» (pulgares), títulos descartados, gustos de géneros y dirección indicados en la encuesta inicial</td><td>Calcular tus recomendaciones.</td></tr>
         <tr><td>Lista de pendientes y series que sigues</td><td>Guardar tu lista y avisarte de cambios.</td></tr>
         <tr><td>Estado de disponibilidad de tus pendientes e historial de avisos</td><td>Detectar cuándo un pendiente llega a tus plataformas o deja de estar, o cuándo empieza una temporada nueva, sin repetir avisos.</td></tr>
         <tr><td>Identificador de notificaciones del móvil (token de Firebase Cloud Messaging)</td><td>Enviarte esos avisos como notificación, solo si lo activas.</td></tr>
         <tr><td>Contadores de peticiones por usuario</td><td>Evitar abusos del servicio. Se borran a los 10 minutos.</td></tr>
+        <tr><td>Contador diario de recomendaciones con la IA gratuita</td><td>Repartir el cupo gratuito entre los usuarios. Solo se guarda el del día en curso.</td></tr>
         <tr><td>Registros técnicos del servidor (por ejemplo, dirección IP y hora de acceso)</td><td>Seguridad y resolución de fallos. Los guarda el proveedor del servidor durante un tiempo limitado.</td></tr>
       </tbody>
     </table>
 
-    <p><strong>Solo en tu móvil</strong> (nunca se envían al servidor): el tema y el idioma elegidos, tu preferencia de notificaciones y, si usas la IA, el proveedor, el modelo y tu clave de API. La clave se guarda cifrada con el almacén seguro de Android.</p>
+    <p><strong>Solo en tu móvil</strong> (nunca se envían al servidor): el tema y el idioma elegidos, tu preferencia de notificaciones y, si usas la IA, cuál has elegido y, con tu propia clave, el proveedor, el modelo y la clave. La clave se guarda cifrada con el almacén seguro de Android.</p>
 
     <p>La app <strong>no</strong> pide tu nombre, tu ubicación, tus contactos ni ningún otro dato, y no incluye anuncios ni herramientas de analítica o seguimiento.</p>
 
     <h2>3. Inteligencia artificial (opcional)</h2>
-    <p>Si configuras una IA (por ejemplo, OpenRouter, Anthropic, OpenAI, Google Gemini o Groq), la app envía <strong>directamente desde tu móvil</strong> a ese proveedor, con tu propia clave y tu propia cuenta: títulos que has puntuado con su nota y la lista de títulos candidatos. Nunca se envían tu correo ni el identificador de tu cuenta. Ese envío se rige por la política de privacidad del proveedor que elijas. Si no configuras ninguna IA, no se envía nada a estos servicios.</p>
+    <p>La IA viene desactivada. Solo si eliges una, se le envían los títulos que has puntuado o marcado con pulgar (con su nota), tus géneros favoritos y la lista de títulos candidatos para que los ordene y explique. <strong>Nunca</strong> se envían tu correo ni el identificador de tu cuenta. Hay dos formas:</p>
+    <ul>
+      <li><strong>IA gratuita</strong>: el servidor de la app hace el envío, con la cuenta del proyecto, a <strong>Groq</strong> (Groq Inc., EE. UU.) o a <strong>OpenRouter</strong> (OpenRouter Inc., EE. UU.), según la que elijas. OpenRouter lo reenvía a un proveedor de modelos gratuitos que puede guardar esos textos para mejorar sus modelos. Hay un máximo de recomendaciones con IA al día por usuario.</li>
+      <li><strong>Tu propia clave</strong> (avanzado): la app envía esos datos <strong>directamente desde tu móvil</strong> al proveedor que configures (por ejemplo, OpenRouter, Anthropic, OpenAI, Google Gemini o Groq), con tu clave y tu cuenta. Ese envío se rige por la política de privacidad de ese proveedor.</li>
+    </ul>
+    <p>Puedes dejar de usar la IA en cualquier momento desde Ajustes. Si no eliges ninguna, no se envía nada a estos servicios.</p>
 
     <h2>4. Base legal</h2>
     <ul>
@@ -58,6 +64,7 @@
       <li><strong>Google Firebase Cloud Messaging</strong> (Google): entrega de notificaciones al móvil, solo si las activas.</li>
       <li><strong>TMDB</strong> (The Movie Database): las carátulas e imágenes se descargan directamente desde sus servidores, por lo que estos ven la dirección IP de tu móvil, como con cualquier imagen de internet. Las búsquedas y fichas las pide el servidor de la app, sin datos tuyos.</li>
       <li><strong>OMDb</strong>: notas de IMDb, Rotten Tomatoes y Metacritic. Las consulta el servidor de la app, sin datos tuyos.</li>
+      <li><strong>Groq</strong> y <strong>OpenRouter</strong>: IA gratuita, solo si la eliges (ver apartado 3).</li>
       <li><strong>GitHub</strong> (GitHub Inc.): aloja esta web y las descargas. Al abrirse, la app consulta a GitHub si hay una versión nueva. Esa consulta no lleva datos tuyos, aunque GitHub ve la dirección IP del móvil.</li>
     </ul>
     <p>Algunos de estos proveedores están en Estados Unidos o pueden tratar datos allí. Las transferencias se amparan en los mecanismos previstos por el RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo que ofrecen esos proveedores.</p>
@@ -69,7 +76,7 @@
     <p>Puedes acceder a tus datos, rectificarlos, borrarlos, oponerte a su tratamiento, pedir que se limite y solicitar su portabilidad.</p>
     <ul>
       <li><strong>Borrar tu cuenta y todos tus datos:</strong> desde la app, en Mi cuenta → Eliminar mi cuenta. También puedes pedirlo por correo: <a href="borrar-cuenta.html">cómo borrar tu cuenta</a>.</li>
-      <li><strong>Borrar solo tu historial</strong> (notas, descartes y gustos): Mi cuenta → Borrar mi historial.</li>
+      <li><strong>Borrar solo tu historial</strong> (notas, pulgares, descartes y gustos): Mi cuenta → Borrar mi historial.</li>
       <li>Para el resto de derechos, escribe al correo de contacto desde la dirección de tu cuenta.</li>
     </ul>
     <p>Si crees que no se han respetado tus derechos, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
