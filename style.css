@@ -46,3 +46,6 @@ form.descarga label { display: flex; gap: .6rem; align-items: flex-start; margin
 form.descarga input[type=checkbox] { width: 1.35rem; height: 1.35rem; margin-top: .15rem; flex: none; accent-color: var(--accent); }
 button.button { border: 0; font: inherit; font-weight: 700; cursor: pointer; margin-top: .5rem; }
 button.button:disabled { opacity: .45; cursor: not-allowed; }
+[hidden] { display: none !important; }
+.compartir { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+.compartir .button { margin-top: 0; }

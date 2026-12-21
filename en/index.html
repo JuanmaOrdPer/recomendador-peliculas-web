@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Movie and series recommender</title>
   <meta name="description" content="Free, ad-free Android app that recommends movies and series from your ratings and tells you where to watch them.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Recomendador">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Movie and series recommender">
+  <meta property="og:description" content="Free Android app with no ads: rate what you have watched and it tells you what to watch next and where.">
+  <meta property="og:url" content="https://juanmaordper.github.io/recomendador-peliculas-web/en/">
+  <meta property="og:image" content="https://juanmaordper.github.io/recomendador-peliculas-web/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Movie and series recommender">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#b71c1c">
   <link rel="stylesheet" href="../style.css">
   <link rel="alternate" hreflang="es" href="../">
 </head>
@@ -22,6 +34,7 @@
       <label><input type="checkbox" required> <span>I am 14 or older.</span></label>
       <button class="button" type="submit" disabled>Download for Android</button>
       <p class="estado muted" role="status" aria-live="polite"></p>
+      <p class="ayuda muted" hidden>Stuck at 100%? Open your <strong>browser downloads</strong> and tap the file. If you opened this page from WhatsApp or another app, open it in the browser (⋮ menu → “Open in…”) and download from there.</p>
       <noscript><p>JavaScript is turned off in your browser. If you accept the <a href="terms.html">terms of use</a>, you can download it from the <a href="https://github.com/JuanmaOrdPer/recomendador-peliculas-web/releases/latest">releases page</a>.</p></noscript>
     </form>
     <p class="muted">Requires Android 7.0 or later (64-bit). Not on Google Play: install it from here.</p>
@@ -50,6 +63,13 @@
       <strong>Check that the download is genuine</strong> (optional).
       Each release lists the file's SHA-256 fingerprint. The signing certificate is always this one (SHA-256):<br><code style="word-break: break-all;">1880a62746a12298049201a89282207686fd57a3db547c3f289a0c62fc8cce88</code><br>If it ever does not match, do not install that file.
     </div>
+
+    <h2 id="compartir">Share it</h2>
+    <p>Share the website on WhatsApp or anywhere else: it shows up with a picture and description.</p>
+    <p class="compartir" data-titulo="Movie and series recommender" data-texto="Check out this app to find what movie or series to watch and where it is streaming. Free, no ads:" data-url="https://juanmaordper.github.io/recomendador-peliculas-web/en/">
+      <button class="button" type="button" hidden>Share</button>
+      <a class="button" href="https://wa.me/?text=Check%20out%20this%20app%20to%20find%20what%20movie%20or%20series%20to%20watch%20and%20where%20it%20is%20streaming.%20Free%2C%20no%20ads%3A%20https%3A//juanmaordper.github.io/recomendador-peliculas-web/en/" rel="noopener">Send on WhatsApp</a>
+    </p>
 
     <h2 id="iphone">What about iPhone?</h2>
     <p>For now, <strong>it is not available for iPhone</strong>. Apple does not allow installing apps downloaded from a website: they must go through the App Store or TestFlight, which needs a paid developer account ($99 a year). It may come if there is interest.</p>

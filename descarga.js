@@ -32,6 +32,8 @@
         var apk = (v.assets || []).filter(function (a) { return /\.apk$/.test(a.name); })[0];
         if (!apk) throw new Error('sin apk');
         estado.textContent = form.dataset.empieza.replace('{nombre}', apk.name);
+        var ayuda = form.querySelector('.ayuda');
+        if (ayuda) ayuda.hidden = false;
         window.location.href = apk.browser_download_url;
       })
       .catch(function () {
@@ -39,5 +41,18 @@
         window.location.href = paginaVersiones;
       })
       .finally(function () { setTimeout(actualizar, 3000); });
+  });
+})();
+
+// Compartir: el menú del móvil (WhatsApp, Telegram…) si el navegador lo
+// tiene; si no, solo queda el enlace directo a WhatsApp.
+(function () {
+  var p = document.querySelector('.compartir');
+  if (!p || !navigator.share) return;
+  var b = p.querySelector('button');
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    navigator.share({ title: p.dataset.titulo, text: p.dataset.texto, url: p.dataset.url })
+      .catch(function () {});
   });
 })();
