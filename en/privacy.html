@@ -34,7 +34,7 @@
         <tr><td>Phone notification identifier (Firebase Cloud Messaging token)</td><td>To deliver those alerts as notifications, only if you turn them on.</td></tr>
         <tr><td>Acceptance of the terms: version accepted, confirmation of being 14 or older, and date and time</td><td>To be able to show which terms you accepted and when. It cannot be changed; it is deleted with your account.</td></tr>
         <tr><td>Per-user request counters</td><td>To prevent abuse. Deleted after 10 minutes.</td></tr>
-        <tr><td>Daily counter of free-AI recommendations</td><td>To share the free quota among users. Only the current day's is kept.</td></tr>
+        <tr><td>Daily counter of free-AI recommendations and their size (tokens)</td><td>To share the free quota among users. Only the current day's is kept.</td></tr>
         <tr><td>Server technical logs (e.g. IP address and access time)</td><td>Security and troubleshooting. Kept by the server provider for a limited time.</td></tr>
       </tbody>
     </table>
@@ -46,7 +46,7 @@
     <h2>3. Artificial intelligence (optional)</h2>
     <p>AI is off by default. Only if you pick one are the titles you rated or gave a thumb (with their score), your favourite genres and the list of candidate titles sent to it, so it can rank and explain them. Your email and account identifier are <strong>never</strong> sent. There are two ways:</p>
     <ul>
-      <li><strong>Free AI</strong>: the app's server sends it, using the project's account, to <strong>Groq</strong> (Groq Inc., USA) or <strong>OpenRouter</strong> (OpenRouter Inc., USA), whichever you pick. OpenRouter forwards it to a free-model provider that may keep those texts to improve its models. There is a daily limit of AI recommendations per user.</li>
+      <li><strong>Free AI</strong>: the app's server sends it, using the project's account, to <strong>Groq</strong> (Groq Inc., USA) or <strong>OpenRouter</strong> (OpenRouter Inc., USA), whichever you pick. OpenRouter forwards it to a free-model provider that may keep those texts to improve its models. There is a daily limit of AI usage per user.</li>
       <li><strong>Your own key</strong> (advanced): the app sends that data <strong>directly from your phone</strong> to the provider you set up (for example OpenRouter, Anthropic, OpenAI, Google Gemini or Groq), with your key and account. That transfer is governed by that provider's privacy policy.</li>
     </ul>
     <p>You can stop using AI at any time in Settings. If you pick none, nothing is sent to these services.</p>
