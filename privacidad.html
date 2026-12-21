@@ -22,6 +22,7 @@
       <li>Solo se guarda lo necesario para que la app funcione: tu correo, tu país y tus plataformas, tus notas y tus listas.</li>
       <li>No hay anuncios, analítica ni seguimiento. Tus datos no se venden ni se ceden para publicidad.</li>
       <li>Tus listas y notas son privadas: ningún otro usuario las ve.</li>
+      <li>Las recomendaciones de la comunidad son opcionales y vienen apagadas. Si las enciendes, tus gustos cuentan de forma anónima: un título solo se recomienda así si les gustó a 5 personas o más, y nadie sabe quiénes.</li>
       <li>La IA es opcional. Si la usas, se le envían tus gustos, pero nunca tu correo ni tu cuenta.</li>
       <li>Puedes borrar tu cuenta y todos tus datos desde la propia app, en cualquier momento.</li>
     </ul>
@@ -36,7 +37,8 @@
       <tbody>
         <tr><td>Correo electrónico</td><td>Crear tu cuenta y enviarte el enlace de acceso. No se usa para publicidad ni boletines.</td><td>Mientras tengas cuenta</td></tr>
         <tr><td>País, idioma y plataformas que tienes contratadas</td><td>Mostrar dónde ver cada título en tu país y dar prioridad a lo que está en tus plataformas.</td><td>Mientras tengas cuenta</td></tr>
-        <tr><td>Notas (1 a 10), «me gusta» y «no me gusta», títulos descartados, y los géneros y personas que indicas en la encuesta inicial</td><td>Calcular tus recomendaciones.</td><td>Mientras tengas cuenta, o hasta que borres tu historial</td></tr>
+        <tr><td>Notas (1 a 10), «me gusta» y «no me gusta», títulos descartados, los géneros y personas que indicas en la encuesta inicial, y tus actores y directores favoritos</td><td>Calcular tus recomendaciones.</td><td>Mientras tengas cuenta, o hasta que borres tu historial</td></tr>
+        <tr><td>Si tienes encendidas las recomendaciones de la comunidad (sí o no)</td><td>Saber si tus gustos pueden contar, de forma anónima, para la comunidad (ver <a href="#comunidad">apartado 4</a>).</td><td>Mientras tengas cuenta</td></tr>
         <tr><td>Lista de pendientes, series que sigues y «Mis clásicos»</td><td>Guardar tus listas y avisarte de cambios. Solo las ves tú.</td><td>Mientras tengas cuenta</td></tr>
         <tr><td>Disponibilidad de tus pendientes e historial de avisos</td><td>Detectar cuándo un pendiente llega a tus plataformas o deja de estar, o cuándo empieza una temporada nueva, sin repetir avisos.</td><td>Mientras tengas cuenta</td></tr>
         <tr><td>Identificador de notificaciones del móvil (token de Firebase Cloud Messaging)</td><td>Enviarte esos avisos como notificación, solo si lo activas.</td><td>Hasta que cierres sesión, desactives los avisos o deje de ser válido</td></tr>
@@ -59,16 +61,28 @@
     </ul>
     <p>Puedes dejar de usar la IA en cualquier momento desde Ajustes. Si no eliges ninguna, no se envía nada a estos servicios.</p>
 
-    <h2>4. Por qué se pueden tratar (base legal)</h2>
+    <h2 id="comunidad">4. Recomendaciones de la comunidad (opcional)</h2>
+    <p>Es la sección «A otros con tus gustos también les gustó». <strong>Viene apagada.</strong> Solo funciona si la enciendes en Ajustes, después de leer qué supone, y solo la reciben quienes también comparten.</p>
+    <ul>
+      <li><strong>Qué se usa:</strong> qué títulos te gustan (los que has puntuado con 8 o más y los que tienen tu «me gusta»). Nada más: ni tu correo, ni tu cuenta, ni tus otras notas, ni tus listas, ni tus favoritos.</li>
+      <li><strong>Cómo:</strong> el servidor busca personas que también comparten y a las que les gusta algún título que te gusta a ti, y te propone lo que les gustó a ellas y tú aún no has visto.</li>
+      <li><strong>Mínimo de 5 personas:</strong> un título solo se recomienda así si lo respaldan <strong>5 personas distintas como mínimo</strong>, sin contarte a ti. Ese mínimo no se baja nunca; mientras haya pocos usuarios que compartan, puede que no veas ninguna.</li>
+      <li><strong>Lo que nadie sabe:</strong> la base de datos solo devuelve qué títulos; nunca quiénes son esas personas, cuántas son ni qué notas pusieron. No lo ven otros usuarios, ni la app, ni el servidor de la app. Nadie puede saber que una recomendación viene de ti.</li>
+      <li><strong>Sin copias:</strong> se calcula en el momento con los datos que ya tienes en la app. No se crean perfiles, estadísticas ni tablas aparte con lo compartido.</li>
+      <li><strong>Solo para esto:</strong> no se usa para nada más: ni publicidad, ni estudios, ni se vende o se cede a nadie.</li>
+      <li><strong>Retirarlo:</strong> apágalo en Ajustes cuando quieras; tus gustos dejan de contar al instante y dejas de recibir estas recomendaciones. Si borras tu cuenta, igual.</li>
+    </ul>
+
+    <h2>5. Por qué se pueden tratar (base legal)</h2>
     <ul>
       <li><strong>Para darte el servicio que pides</strong> (art. 6.1.b del RGPD): la cuenta, las notas, las recomendaciones, las listas y los avisos dentro de la app.</li>
-      <li><strong>Tu consentimiento</strong> (art. 6.1.a): las notificaciones en el móvil y el uso de la IA. Puedes retirarlo cuando quieras desde Ajustes, sin que afecte a lo hecho antes.</li>
+      <li><strong>Tu consentimiento</strong> (art. 6.1.a): las notificaciones en el móvil, el uso de la IA y las recomendaciones de la comunidad. Puedes retirarlo cuando quieras desde Ajustes, sin que afecte a lo hecho antes.</li>
       <li><strong>Interés legítimo</strong> (art. 6.1.f): los registros técnicos y los límites de peticiones, para mantener el servicio seguro.</li>
       <li><strong>Para poder demostrar el cumplimiento</strong> (art. 7.1 del RGPD): el registro de qué condiciones aceptaste.</li>
     </ul>
     <p>Las recomendaciones se calculan automáticamente a partir de tus notas, pero no tienen efectos jurídicos ni te afectan de forma significativa.</p>
 
-    <h2>5. Quién más interviene</h2>
+    <h2>6. Quién más interviene</h2>
     <p>Estos proveedores tratan datos para que la app funcione, solo para eso:</p>
     <ul>
       <li><strong>Supabase</strong> (Supabase Inc.): servidor, base de datos e inicio de sesión. Guarda los datos de la tabla anterior.</li>
@@ -81,30 +95,32 @@
     </ul>
     <p>Algunos de estos proveedores están en Estados Unidos o pueden tratar datos allí. Esas transferencias se amparan en los mecanismos del RGPD que ofrece cada proveedor: el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
 
-    <h2>6. Cuando borras tu cuenta</h2>
+    <h2>7. Cuando borras tu cuenta</h2>
     <p>Todos los datos asociados se eliminan en ese momento. Solo quedan las copias de seguridad del proveedor del servidor, que se sobrescriben en su ciclo habitual, y los registros técnicos, que caducan solos. Lo que ya se envió a una IA (ver apartado 3) no se puede recuperar desde la app.</p>
 
-    <h2>7. Tus derechos</h2>
+    <h2>8. Tus derechos</h2>
     <p>Puedes acceder a tus datos, corregirlos, borrarlos, oponerte a que se traten, pedir que se limite su uso y pedir una copia para llevarla a otro servicio (portabilidad).</p>
     <ul>
       <li><strong>Borrar tu cuenta y todos tus datos:</strong> en la app, Mi cuenta → Eliminar mi cuenta. También puedes pedirlo por correo: <a href="borrar-cuenta.html">cómo borrar tu cuenta</a>.</li>
-      <li><strong>Borrar solo tu historial</strong> (notas, pulgares, descartes y gustos): Mi cuenta → Borrar mi historial.</li>
+      <li><strong>Borrar solo tu historial</strong> (notas, pulgares, descartes y gustos): Mi cuenta → Borrar mi historial. Tus favoritos se quitan en Mi cuenta → Favoritos.</li>
+      <li><strong>Dejar de compartir con la comunidad:</strong> Ajustes → Recomendaciones de la comunidad.</li>
       <li><strong>Ver y corregir</strong> tus notas, listas, país y plataformas: en la propia app.</li>
       <li><strong>El resto de derechos:</strong> escribe al correo de contacto desde la dirección de tu cuenta, para que se pueda comprobar que eres tú. Se te responderá en un plazo de un mes como máximo.</li>
     </ul>
     <p>Si crees que no se han respetado tus derechos, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
 
-    <h2>8. Menores</h2>
+    <h2>9. Menores</h2>
     <p>La app es solo para personas de 14 años o más, y te pide confirmarlo al empezar. Si eres madre, padre o tutor y crees que un menor de 14 años la usa, escribe al correo de contacto y se borrará su cuenta.</p>
 
-    <h2>9. Seguridad</h2>
-    <p>Las comunicaciones van cifradas (HTTPS). En la base de datos, cada usuario solo puede leer y modificar sus propios datos. Las claves privadas del servicio no están en la app. Tu clave de IA no sale de tu móvil salvo hacia el proveedor que elijas. Si hubiera una brecha de seguridad que pusiera en riesgo tus datos, se te avisaría y se comunicaría a la autoridad como exige la ley.</p>
+    <h2>10. Seguridad</h2>
+    <p>Las comunicaciones van cifradas (HTTPS). En la base de datos, cada usuario solo puede leer y modificar sus propios datos. Las recomendaciones de la comunidad las calcula una función de la base de datos que solo puede usar el servidor de la app y que solo devuelve títulos, nunca personas. Las claves privadas del servicio no están en la app. Tu clave de IA no sale de tu móvil salvo hacia el proveedor que elijas. Si hubiera una brecha de seguridad que pusiera en riesgo tus datos, se te avisaría y se comunicaría a la autoridad como exige la ley.</p>
 
-    <h2>10. Esta web</h2>
+    <h2>11. Esta web</h2>
     <p>Esta web no usa cookies, analítica ni seguimiento. GitHub, que la aloja, registra datos técnicos de las visitas (como la dirección IP) por seguridad, según <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">su política de privacidad</a>. Las casillas de la página de descarga no guardan nada: la aceptación que cuenta es la que haces en la app.</p>
 
-    <h2>11. Cambios</h2>
+    <h2>12. Cambios</h2>
     <p>Si esta política cambia, se publicará aquí con una fecha nueva. Si el cambio es importante, la app te pedirá aceptarlo de nuevo.</p>
+    <p class="muted">21 de diciembre de 2026: se añaden los actores y directores favoritos y las recomendaciones de la comunidad (apartado 4). Como la comunidad viene apagada y pide tu consentimiento al encenderla, no hace falta volver a aceptar las condiciones.</p>
   </main>
   <footer class="muted"><a href="./">Inicio</a> · <a href="condiciones.html">Condiciones de uso</a> · <a href="borrar-cuenta.html">Borrar tu cuenta</a></footer>
 </body>

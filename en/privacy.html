@@ -22,6 +22,7 @@
       <li>Only what the app needs is stored: your email, your country and services, your ratings and your lists.</li>
       <li>No ads, analytics or tracking. Your data is not sold or shared for advertising.</li>
       <li>Your lists and ratings are private: no other user can see them.</li>
+      <li>Community recommendations are optional and off by default. If you turn them on, your taste counts anonymously: a title is only recommended this way if at least 5 people liked it, and nobody knows who they are.</li>
       <li>The AI is optional. If you use it, it receives your tastes, but never your email or your account.</li>
       <li>You can delete your account and all your data from the app itself, at any time.</li>
     </ul>
@@ -36,7 +37,8 @@
       <tbody>
         <tr><td>Email address</td><td>To create your account and send you the sign-in link. Not used for advertising or newsletters.</td><td>While you have an account</td></tr>
         <tr><td>Country, language and the services you subscribe to</td><td>To show where to watch each title in your country and prioritise what is on your services.</td><td>While you have an account</td></tr>
-        <tr><td>Ratings (1 to 10), likes and dislikes, dismissed titles, and the genres and people you pick in the initial survey</td><td>To calculate your recommendations.</td><td>While you have an account, or until you clear your history</td></tr>
+        <tr><td>Ratings (1 to 10), likes and dislikes, dismissed titles, the genres and people you pick in the initial survey, and your favourite actors and directors</td><td>To calculate your recommendations.</td><td>While you have an account, or until you clear your history</td></tr>
+        <tr><td>Whether community recommendations are on (yes or no)</td><td>To know whether your taste may count, anonymously, for the community (see <a href="#community">section 4</a>).</td><td>While you have an account</td></tr>
         <tr><td>Watchlist, followed series and "My classics"</td><td>To keep your lists and alert you to changes. Only you can see them.</td><td>While you have an account</td></tr>
         <tr><td>Availability of your watchlist titles and alert history</td><td>To detect when a title arrives on or leaves your services, or a new season starts, without repeating alerts.</td><td>While you have an account</td></tr>
         <tr><td>Phone notification identifier (Firebase Cloud Messaging token)</td><td>To send you those alerts as notifications, only if you turn them on.</td><td>Until you sign out, turn alerts off or it becomes invalid</td></tr>
@@ -59,16 +61,28 @@
     </ul>
     <p>You can stop using the AI at any time in Settings. If you do not choose one, nothing is sent to these services.</p>
 
-    <h2>4. Why it can be processed (legal basis)</h2>
+    <h2 id="community">4. Community recommendations (optional)</h2>
+    <p>This is the "Others with your taste also liked it" feature. <strong>It is off by default.</strong> It only works if you turn it on in Settings, after reading what it involves, and only people who also share receive it.</p>
+    <ul>
+      <li><strong>What is used:</strong> which titles you like (those you rated 8 or more and those with your like). Nothing else: not your email, your account, your other ratings, your lists or your favourites.</li>
+      <li><strong>How:</strong> the server looks for people who also share and who like some title you like, and suggests what they liked that you have not seen yet.</li>
+      <li><strong>At least 5 people:</strong> a title is only recommended this way if it is backed by <strong>at least 5 different people</strong>, not counting you. That minimum is never lowered; while few users share, you may see none.</li>
+      <li><strong>What nobody knows:</strong> the database only returns which titles; never who those people are, how many there are or what ratings they gave. Other users, the app and the app's server never see it. Nobody can tell that a recommendation comes from you.</li>
+      <li><strong>No copies:</strong> it is calculated on the spot from the data you already have in the app. No separate profiles, statistics or tables of what is shared are created.</li>
+      <li><strong>Only for this:</strong> it is used for nothing else: no advertising, no research, never sold or handed over to anyone.</li>
+      <li><strong>Withdrawing:</strong> turn it off in Settings whenever you like; your taste stops counting immediately and you stop receiving these recommendations. The same if you delete your account.</li>
+    </ul>
+
+    <h2>5. Why it can be processed (legal basis)</h2>
     <ul>
       <li><strong>To provide the service you ask for</strong> (Art. 6(1)(b) GDPR): account, ratings, recommendations, lists and in-app alerts.</li>
-      <li><strong>Your consent</strong> (Art. 6(1)(a)): phone notifications and use of the AI. You can withdraw it whenever you like in Settings, without affecting what was done before.</li>
+      <li><strong>Your consent</strong> (Art. 6(1)(a)): phone notifications, use of the AI and community recommendations. You can withdraw it whenever you like in Settings, without affecting what was done before.</li>
       <li><strong>Legitimate interest</strong> (Art. 6(1)(f)): technical logs and request limits, to keep the service secure.</li>
       <li><strong>To demonstrate compliance</strong> (Art. 7(1) GDPR): the record of which terms you accepted.</li>
     </ul>
     <p>Recommendations are calculated automatically from your ratings, but they have no legal effects and do not significantly affect you.</p>
 
-    <h2>5. Who else is involved</h2>
+    <h2>6. Who else is involved</h2>
     <p>These providers process data to make the app work, and only for that:</p>
     <ul>
       <li><strong>Supabase</strong> (Supabase Inc.): server, database and sign-in. Stores the data in the table above.</li>
@@ -81,30 +95,32 @@
     </ul>
     <p>Some of these providers are in the United States or may process data there. Those transfers rely on the GDPR mechanisms each provider offers: the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
 
-    <h2>6. When you delete your account</h2>
+    <h2>7. When you delete your account</h2>
     <p>All associated data is deleted at that moment. Only the server provider's backups, which are overwritten in their normal cycle, and technical logs, which expire on their own, remain. What was already sent to an AI (see section 3) cannot be recalled from the app.</p>
 
-    <h2>7. Your rights</h2>
+    <h2>8. Your rights</h2>
     <p>You can access your data, correct it, delete it, object to its processing, ask for its use to be restricted and ask for a copy to take to another service (portability).</p>
     <ul>
       <li><strong>Delete your account and all your data:</strong> in the app, My account → Delete my account. You can also request it by email: <a href="delete-account.html">how to delete your account</a>.</li>
-      <li><strong>Clear only your history</strong> (ratings, thumbs, dismissed titles and tastes): My account → Clear my history.</li>
+      <li><strong>Clear only your history</strong> (ratings, thumbs, dismissed titles and tastes): My account → Clear my history. Your favourites are removed in My account → Favourites.</li>
+      <li><strong>Stop sharing with the community:</strong> Settings → Community recommendations.</li>
       <li><strong>See and correct</strong> your ratings, lists, country and services: in the app itself.</li>
       <li><strong>Other rights:</strong> write to the contact email from your account's address, so it can be checked that it is you. You will get an answer within one month at most.</li>
     </ul>
     <p>If you believe your rights have not been respected, you can complain to the <a href="https://www.aepd.es/">Spanish Data Protection Agency (AEPD)</a>.</p>
 
-    <h2>8. Children</h2>
+    <h2>9. Children</h2>
     <p>The app is only for people aged 14 or older, and asks you to confirm this at the start. If you are a parent or guardian and believe a child under 14 is using it, write to the contact email and their account will be deleted.</p>
 
-    <h2>9. Security</h2>
-    <p>Communications are encrypted (HTTPS). In the database, each user can only read and change their own data. The service's private keys are not in the app. Your AI key never leaves your phone except to the provider you choose. If a security breach put your data at risk, you would be informed and it would be reported to the authority as the law requires.</p>
+    <h2>10. Security</h2>
+    <p>Communications are encrypted (HTTPS). In the database, each user can only read and change their own data. Community recommendations are calculated by a database function that only the app's server can use and that only returns titles, never people. The service's private keys are not in the app. Your AI key never leaves your phone except to the provider you choose. If a security breach put your data at risk, you would be informed and it would be reported to the authority as the law requires.</p>
 
-    <h2>10. This website</h2>
+    <h2>11. This website</h2>
     <p>This website uses no cookies, analytics or tracking. GitHub, which hosts it, logs technical data about visits (such as the IP address) for security, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its privacy statement</a>. The checkboxes on the download page store nothing: the acceptance that counts is the one you give in the app.</p>
 
-    <h2>11. Changes</h2>
+    <h2>12. Changes</h2>
     <p>If this policy changes, it will be published here with a new date. If the change is important, the app will ask you to accept it again.</p>
+    <p class="muted">21 December 2026: favourite actors and directors and community recommendations (section 4) were added. As the community feature is off by default and asks for your consent when you turn it on, you do not need to accept the terms again.</p>
   </main>
   <footer class="muted"><a href="./">Home</a> · <a href="terms.html">Terms of use</a> · <a href="delete-account.html">Delete your account</a></footer>
 </body>
