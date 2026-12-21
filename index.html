@@ -17,7 +17,13 @@
     <h1>Recomendador de películas y series</h1>
     <p>Puntúa lo que has visto y la app te recomienda qué ver, en qué plataforma está y si va incluida en tu suscripción, de alquiler o de compra. Es gratis, no tiene anuncios y no vende tus datos.</p>
 
-    <p><a class="button" href="https://github.com/JuanmaOrdPer/recomendador-peliculas-web/releases/latest">Descargar para Android</a></p>
+    <form id="descarga" class="descarga" data-preparando="Preparando la descarga…" data-empieza="Descargando {nombre}. Si no empieza, revisa las descargas del navegador." data-fallo="No se pudo preparar la descarga directa: abriendo la página de versiones…">
+      <label><input type="checkbox" required> <span>He leído y acepto las <a href="condiciones.html">condiciones de uso</a> y la <a href="privacidad.html">política de privacidad</a>.</span></label>
+      <label><input type="checkbox" required> <span>Tengo 14 años o más.</span></label>
+      <button class="button" type="submit" disabled>Descargar para Android</button>
+      <p class="estado muted" role="status" aria-live="polite"></p>
+      <noscript><p>Tu navegador tiene JavaScript desactivado. Si aceptas las <a href="condiciones.html">condiciones de uso</a>, puedes descargarla desde la <a href="https://github.com/JuanmaOrdPer/recomendador-peliculas-web/releases/latest">página de versiones</a>.</p></noscript>
+    </form>
     <p class="muted">Necesita Android 7.0 o superior (64 bits). No está en Google Play: se instala desde aquí.</p>
 
     <img class="shot" src="img/para_ti.jpg" width="720" height="1482" alt="Pantalla «Para ti»: recomendaciones con su carátula, nota, el motivo y los logos de las plataformas donde verlas.">
@@ -29,12 +35,12 @@
       <li>Dónde verla en tu país y cómo (suscripción, alquiler o compra).</li>
       <li>Lista de pendientes y avisos cuando un pendiente llega a tus plataformas o sale una temporada nueva.</li>
       <li>Clásicos premiados en Cannes, Venecia, Berlín y los Óscar.</li>
-      <li>Opcional: una IA de tu elección ordena y explica las recomendaciones, con tu propia clave, que se queda en tu móvil.</li>
+      <li>Opcional: una IA gratuita que eliges tú ordena y explica las recomendaciones (o tu propia clave, que se queda en tu móvil).</li>
     </ul>
 
     <h2>Cómo instalarla</h2>
     <ol>
-      <li>Desde el móvil, pulsa <strong>Descargar para Android</strong> y, en la página que se abre, toca el archivo <code>recomendador-….apk</code>.</li>
+      <li>Desde el móvil, marca las dos casillas y pulsa <strong>Descargar para Android</strong>: el archivo <code>recomendador-….apk</code> se descarga directamente.</li>
       <li>Ábrelo cuando termine la descarga. Android pedirá permitir instalar apps desde el navegador: acéptalo solo para esta instalación.</li>
       <li>Entra con tu correo: te llegará un enlace. Ábrelo <strong>en el mismo móvil</strong>.</li>
     </ol>
@@ -50,10 +56,11 @@
 
     <h2>Privacidad</h2>
     <p>Solo se guarda lo necesario para que funcione: tu correo, tu país, tus plataformas y tus notas y listas. Sin anuncios ni analítica. Puedes borrar tu cuenta y todos tus datos desde la propia app.</p>
-    <p><a href="privacidad.html">Política de privacidad</a> · <a href="borrar-cuenta.html">Borrar tu cuenta</a></p>
+    <p><a href="condiciones.html">Condiciones de uso</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="borrar-cuenta.html">Borrar tu cuenta</a></p>
   </main>
   <footer class="muted">
     Este producto usa la API de TMDB, pero no está avalado ni certificado por TMDB. Datos de disponibilidad: JustWatch (a través de TMDB). Notas: OMDb.
   </footer>
+  <script src="descarga.js"></script>
 </body>
 </html>

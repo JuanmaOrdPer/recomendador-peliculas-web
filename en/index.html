@@ -17,7 +17,13 @@
     <h1>Movie and series recommender</h1>
     <p>Rate what you have watched and the app recommends what to watch next, which service has it and whether it is included in your subscription, for rent or to buy. It is free, has no ads and does not sell your data.</p>
 
-    <p><a class="button" href="https://github.com/JuanmaOrdPer/recomendador-peliculas-web/releases/latest">Download for Android</a></p>
+    <form id="descarga" class="descarga" data-preparando="Preparing the download…" data-empieza="Downloading {nombre}. If it does not start, check your browser's downloads." data-fallo="The direct download could not be prepared: opening the releases page…">
+      <label><input type="checkbox" required> <span>I have read and accept the <a href="terms.html">terms of use</a> and the <a href="privacy.html">privacy policy</a>.</span></label>
+      <label><input type="checkbox" required> <span>I am 14 or older.</span></label>
+      <button class="button" type="submit" disabled>Download for Android</button>
+      <p class="estado muted" role="status" aria-live="polite"></p>
+      <noscript><p>JavaScript is turned off in your browser. If you accept the <a href="terms.html">terms of use</a>, you can download it from the <a href="https://github.com/JuanmaOrdPer/recomendador-peliculas-web/releases/latest">releases page</a>.</p></noscript>
+    </form>
     <p class="muted">Requires Android 7.0 or later (64-bit). Not on Google Play: install it from here.</p>
 
     <img class="shot" src="../img/para_ti.jpg" width="720" height="1482" alt="“For you” screen: recommendations with poster, score, the reason and the logos of the services where to watch them.">
@@ -29,12 +35,12 @@
       <li>Where to watch it in your country and how (subscription, rent or buy).</li>
       <li>A watchlist, with alerts when a title arrives on your services or a new season starts.</li>
       <li>Award-winning classics from Cannes, Venice, Berlin and the Oscars.</li>
-      <li>Optional: an AI of your choice ranks and explains recommendations, using your own key, which stays on your phone.</li>
+      <li>Optional: a free AI you choose ranks and explains recommendations (or your own key, which stays on your phone).</li>
     </ul>
 
     <h2>How to install</h2>
     <ol>
-      <li>On your phone, tap <strong>Download for Android</strong> and, on the page that opens, tap the <code>recomendador-….apk</code> file.</li>
+      <li>On your phone, tick both boxes and tap <strong>Download for Android</strong>: the <code>recomendador-….apk</code> file downloads directly.</li>
       <li>Open it when the download finishes. Android will ask to allow installing apps from the browser: allow it just for this install.</li>
       <li>Sign in with your email: you will get a link. Open it <strong>on the same phone</strong>.</li>
     </ol>
@@ -50,10 +56,11 @@
 
     <h2>Privacy</h2>
     <p>Only what the app needs is stored: your email, country, services, ratings and lists. No ads, no analytics. You can delete your account and all your data from within the app.</p>
-    <p><a href="privacy.html">Privacy policy</a> · <a href="delete-account.html">Delete your account</a></p>
+    <p><a href="terms.html">Terms of use</a> · <a href="privacy.html">Privacy policy</a> · <a href="delete-account.html">Delete your account</a></p>
   </main>
   <footer class="muted">
     This product uses the TMDB API but is not endorsed or certified by TMDB. Availability data: JustWatch (via TMDB). Ratings: OMDb.
   </footer>
+  <script src="../descarga.js"></script>
 </body>
 </html>

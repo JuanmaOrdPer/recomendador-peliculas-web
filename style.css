@@ -41,3 +41,8 @@ table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid var(--card); }
 footer { padding: 2rem 1.25rem 3rem; font-size: .95rem; }
 img.shot { width: 100%; height: auto; max-width: 20rem; border-radius: 12px; display: block; margin: 1rem auto; }
+form.descarga { background: var(--card); border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+form.descarga label { display: flex; gap: .6rem; align-items: flex-start; margin: .5rem 0; cursor: pointer; }
+form.descarga input[type=checkbox] { width: 1.35rem; height: 1.35rem; margin-top: .15rem; flex: none; accent-color: var(--accent); }
+button.button { border: 0; font: inherit; font-weight: 700; cursor: pointer; margin-top: .5rem; }
+button.button:disabled { opacity: .45; cursor: not-allowed; }
