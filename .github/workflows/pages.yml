@@ -57,8 +57,9 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site/descargas
-          cp -r index.html privacidad.html condiciones.html borrar-cuenta.html \
-            style.css descarga.js img en _site/
+          # Todo el repositorio salvo lo que no es la web.
+          rsync -a --exclude .git --exclude .github --exclude _site \
+            --exclude README.md ./ _site/
           rel="$(gh api "repos/$REPO/releases/latest")"
           tag="$(jq -r .tag_name <<<"$rel")"
           id="$(jq -r '[.assets[] | select(.name | endswith(".apk"))][0].id // empty' <<<"$rel")"
