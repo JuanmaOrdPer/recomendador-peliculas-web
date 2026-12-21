@@ -36,6 +36,8 @@
       <thead><tr><th scope="col">Datos</th><th scope="col">Para qué</th><th scope="col">Cuánto tiempo</th></tr></thead>
       <tbody>
         <tr><td>Correo electrónico</td><td>Crear tu cuenta y enviarte el enlace de acceso. No se usa para publicidad ni boletines.</td><td>Mientras tengas cuenta</td></tr>
+        <tr><td>Solo si entras con Google: el identificador de tu cuenta de Google y lo que Google comparte al entrar (correo, nombre y foto de perfil)</td><td>Iniciar sesión. El nombre y la foto no se muestran ni se usan para nada.</td><td>Mientras tengas cuenta</td></tr>
+        <tr><td>Solo si activas la verificación en dos pasos: la clave de tu app de códigos, y tus códigos de respaldo guardados como huella (<em>hash</em>), que no permite recuperarlos, con la fecha en que se usa cada uno</td><td>Pedir el código de tu móvil al entrar y dejarte recuperar la cuenta si lo pierdes.</td><td>Hasta que la desactives o borres tu cuenta</td></tr>
         <tr><td>País, idioma y plataformas que tienes contratadas</td><td>Mostrar dónde ver cada título en tu país y dar prioridad a lo que está en tus plataformas.</td><td>Mientras tengas cuenta</td></tr>
         <tr><td>Notas (1 a 10), «me gusta» y «no me gusta», títulos descartados, los géneros y personas que indicas en la encuesta inicial, y tus actores y directores favoritos</td><td>Calcular tus recomendaciones.</td><td>Mientras tengas cuenta, o hasta que borres tu historial</td></tr>
         <tr><td>Si tienes encendidas las recomendaciones de la comunidad (sí o no)</td><td>Saber si tus gustos pueden contar, de forma anónima, para la comunidad (ver <a href="#comunidad">apartado 4</a>).</td><td>Mientras tengas cuenta</td></tr>
@@ -50,7 +52,7 @@
     </table>
 
     <p><strong>Solo en tu móvil</strong> (nunca se envían al servidor): el tema y el idioma, tu preferencia de notificaciones y la IA que has elegido. Con tu propia clave de IA también se guardan el proveedor, el modelo y la clave, esta última cifrada con el almacén seguro de Android.</p>
-    <p>La app <strong>no</strong> pide tu nombre, tu ubicación ni tus contactos, y no incluye anuncios ni herramientas de analítica o seguimiento.</p>
+    <p>La app <strong>no</strong> pide tu nombre (si entras con Google, Google lo comparte, pero no se usa), tu ubicación ni tus contactos, y no incluye anuncios ni herramientas de analítica o seguimiento.</p>
     <p>Los datos de películas y series que la app guarda temporalmente en su servidor (fichas, carátulas, plataformas, notas) son públicos y no son datos tuyos. Se renuevan solos y se borran a los 150 días como mucho.</p>
 
     <h2 id="ia">3. Inteligencia artificial (opcional)</h2>
@@ -86,6 +88,7 @@
     <p>Estos proveedores tratan datos para que la app funcione, solo para eso:</p>
     <ul>
       <li><strong>Supabase</strong> (Supabase Inc.): servidor, base de datos e inicio de sesión. Guarda los datos de la tabla anterior.</li>
+      <li><strong>Google</strong> (Google Ireland Ltd.): solo si eliges «Continuar con Google». Comprueba quién eres y comparte con la app tu correo, tu nombre y tu foto de perfil; Google sabe así que usas la app.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, Francia): envía el correo con el enlace de acceso. Recibe tu dirección de correo y ese mensaje.</li>
       <li><strong>Google Firebase Cloud Messaging</strong> (Google): entrega las notificaciones al móvil, solo si las activas.</li>
       <li><strong>Groq</strong> y <strong>OpenRouter</strong>: la IA gratuita, solo si la eliges (ver apartado 3).</li>
@@ -113,7 +116,7 @@
     <p>La app es solo para personas de 14 años o más, y te pide confirmarlo al empezar. Si eres madre, padre o tutor y crees que un menor de 14 años la usa, escribe al correo de contacto y se borrará su cuenta.</p>
 
     <h2>10. Seguridad</h2>
-    <p>Las comunicaciones van cifradas (HTTPS). En la base de datos, cada usuario solo puede leer y modificar sus propios datos. Las recomendaciones de la comunidad las calcula una función de la base de datos que solo puede usar el servidor de la app y que solo devuelve títulos, nunca personas. Las claves privadas del servicio no están en la app. Tu clave de IA no sale de tu móvil salvo hacia el proveedor que elijas. Si hubiera una brecha de seguridad que pusiera en riesgo tus datos, se te avisaría y se comunicaría a la autoridad como exige la ley.</p>
+    <p>Las comunicaciones van cifradas (HTTPS). En la base de datos, cada usuario solo puede leer y modificar sus propios datos. Si activas la verificación en dos pasos, la propia base de datos no enseña ni deja cambiar nada de tu cuenta hasta que se escriba el código de tu móvil, aunque alguien entre en tu correo o en tu cuenta de Google. Las recomendaciones de la comunidad las calcula una función de la base de datos que solo puede usar el servidor de la app y que solo devuelve títulos, nunca personas. Las claves privadas del servicio no están en la app. Tu clave de IA no sale de tu móvil salvo hacia el proveedor que elijas. Si hubiera una brecha de seguridad que pusiera en riesgo tus datos, se te avisaría y se comunicaría a la autoridad como exige la ley.</p>
 
     <h2>11. Esta web</h2>
     <p>Esta web no usa cookies, analítica ni seguimiento. GitHub, que la aloja, registra datos técnicos de las visitas (como la dirección IP) por seguridad, según <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">su política de privacidad</a>. Las casillas de la página de descarga no guardan nada: la aceptación que cuenta es la que haces en la app.</p>
@@ -121,6 +124,7 @@
     <h2>12. Cambios</h2>
     <p>Si esta política cambia, se publicará aquí con una fecha nueva. Si el cambio es importante, la app te pedirá aceptarlo de nuevo.</p>
     <p class="muted">21 de diciembre de 2026: se añaden los actores y directores favoritos y las recomendaciones de la comunidad (apartado 4). Como la comunidad viene apagada y pide tu consentimiento al encenderla, no hace falta volver a aceptar las condiciones.</p>
+    <p class="muted">21 de diciembre de 2026 (después): se añaden la entrada con Google y la verificación en dos pasos, las dos opcionales. Solo tratan datos nuevos si las eliges, así que tampoco hace falta volver a aceptar las condiciones.</p>
   </main>
   <footer class="muted"><a href="./">Inicio</a> · <a href="condiciones.html">Condiciones de uso</a> · <a href="borrar-cuenta.html">Borrar tu cuenta</a></footer>
 </body>

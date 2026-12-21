@@ -36,6 +36,8 @@
       <thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">How long</th></tr></thead>
       <tbody>
         <tr><td>Email address</td><td>To create your account and send you the sign-in link. Not used for advertising or newsletters.</td><td>While you have an account</td></tr>
+        <tr><td>Only if you sign in with Google: your Google account identifier and what Google shares at sign-in (email, name and profile picture)</td><td>To sign you in. Your name and picture are not shown or used for anything.</td><td>While you have an account</td></tr>
+        <tr><td>Only if you turn on two-step verification: the key of your authenticator app, and your backup codes stored as a fingerprint (<em>hash</em>) they cannot be recovered from, with the date each one is used</td><td>To ask for your phone&#8217;s code when you sign in and to let you recover your account if you lose it.</td><td>Until you turn it off or delete your account</td></tr>
         <tr><td>Country, language and the services you subscribe to</td><td>To show where to watch each title in your country and prioritise what is on your services.</td><td>While you have an account</td></tr>
         <tr><td>Ratings (1 to 10), likes and dislikes, dismissed titles, the genres and people you pick in the initial survey, and your favourite actors and directors</td><td>To calculate your recommendations.</td><td>While you have an account, or until you clear your history</td></tr>
         <tr><td>Whether community recommendations are on (yes or no)</td><td>To know whether your taste may count, anonymously, for the community (see <a href="#community">section 4</a>).</td><td>While you have an account</td></tr>
@@ -50,7 +52,7 @@
     </table>
 
     <p><strong>Only on your phone</strong> (never sent to the server): theme and language, your notification preference and the AI you chose. With your own AI key, the provider, the model and the key are also stored, the key encrypted with Android's secure storage.</p>
-    <p>The app does <strong>not</strong> ask for your name, location or contacts, and has no ads or analytics or tracking tools.</p>
+    <p>The app does <strong>not</strong> ask for your name (if you sign in with Google, Google shares it, but it is not used), location or contacts, and has no ads or analytics or tracking tools.</p>
     <p>The movie and series data the app keeps temporarily on its server (titles, posters, services, ratings) is public and is not your data. It refreshes itself and is deleted after 150 days at most.</p>
 
     <h2 id="ai">3. Artificial intelligence (optional)</h2>
@@ -86,6 +88,7 @@
     <p>These providers process data to make the app work, and only for that:</p>
     <ul>
       <li><strong>Supabase</strong> (Supabase Inc.): server, database and sign-in. Stores the data in the table above.</li>
+      <li><strong>Google</strong> (Google Ireland Ltd.): only if you choose &#8220;Continue with Google&#8221;. It checks who you are and shares your email, name and profile picture with the app; Google therefore knows you use the app.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, France): sends the sign-in email. Receives your email address and that message.</li>
       <li><strong>Google Firebase Cloud Messaging</strong> (Google): delivers notifications to the phone, only if you turn them on.</li>
       <li><strong>Groq</strong> and <strong>OpenRouter</strong>: the free AI, only if you choose it (see section 3).</li>
@@ -113,7 +116,7 @@
     <p>The app is only for people aged 14 or older, and asks you to confirm this at the start. If you are a parent or guardian and believe a child under 14 is using it, write to the contact email and their account will be deleted.</p>
 
     <h2>10. Security</h2>
-    <p>Communications are encrypted (HTTPS). In the database, each user can only read and change their own data. Community recommendations are calculated by a database function that only the app's server can use and that only returns titles, never people. The service's private keys are not in the app. Your AI key never leaves your phone except to the provider you choose. If a security breach put your data at risk, you would be informed and it would be reported to the authority as the law requires.</p>
+    <p>Communications are encrypted (HTTPS). In the database, each user can only read and change their own data. If you turn on two-step verification, the database itself shows and changes nothing in your account until your phone&#8217;s code is entered, even if someone gets into your email or your Google account. Community recommendations are calculated by a database function that only the app's server can use and that only returns titles, never people. The service's private keys are not in the app. Your AI key never leaves your phone except to the provider you choose. If a security breach put your data at risk, you would be informed and it would be reported to the authority as the law requires.</p>
 
     <h2>11. This website</h2>
     <p>This website uses no cookies, analytics or tracking. GitHub, which hosts it, logs technical data about visits (such as the IP address) for security, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its privacy statement</a>. The checkboxes on the download page store nothing: the acceptance that counts is the one you give in the app.</p>
@@ -121,6 +124,7 @@
     <h2>12. Changes</h2>
     <p>If this policy changes, it will be published here with a new date. If the change is important, the app will ask you to accept it again.</p>
     <p class="muted">21 December 2026: favourite actors and directors and community recommendations (section 4) were added. As the community feature is off by default and asks for your consent when you turn it on, you do not need to accept the terms again.</p>
+    <p class="muted">21 December 2026 (later): sign-in with Google and two-step verification were added, both optional. They only process new data if you choose them, so you do not need to accept the terms again either.</p>
   </main>
   <footer class="muted"><a href="./">Home</a> · <a href="terms.html">Terms of use</a> · <a href="delete-account.html">Delete your account</a></footer>
 </body>
