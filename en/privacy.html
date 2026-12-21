@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Recommender</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" hreflang="es" href="../privacidad.html">
+</head>
+<body>
+  <header>
+    <a href="./">Recommender</a>
+    <a href="../privacidad.html" lang="es" hreflang="es">Español</a>
+  </header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="muted">Last updated: 21 December 2026. The <a href="../privacidad.html" lang="es">Spanish version</a> prevails in case of discrepancy.</p>
+
+    <p>This policy explains what data the Android app <strong>Movie and series recommender</strong> (“the app”) processes, why, and how you can control it. In short: only what the app needs to work is stored, there are no ads or analytics, and your data is never sold or shared for advertising.</p>
+
+    <h2>1. Controller</h2>
+    <p>The controller is the app's developer, an individual who offers it free of charge and on a non-profit basis (GitHub user <a href="https://github.com/JuanmaOrdPer">JuanmaOrdPer</a>).</p>
+    <p>Contact for any privacy matter: <strong>(contact email to be published)</strong>.</p>
+
+    <h2>2. What data is processed and why</h2>
+    <table>
+      <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Email address</td><td>To create your account and send you the sign-in link. Never used for advertising or newsletters.</td></tr>
+        <tr><td>Country, language and the streaming services you subscribe to</td><td>To show where each title can be watched in your country and prioritise what is on your services.</td></tr>
+        <tr><td>Ratings (1–10), likes, dismissed titles, and the genre and director preferences you give in the first survey</td><td>To compute your recommendations.</td></tr>
+        <tr><td>Watchlist and followed series</td><td>To keep your list and alert you to changes.</td></tr>
+        <tr><td>Availability status of your watchlist titles and alert history</td><td>To detect when a title arrives on or leaves your services, or a new season starts, without repeating alerts.</td></tr>
+        <tr><td>Phone notification identifier (Firebase Cloud Messaging token)</td><td>To deliver those alerts as notifications, only if you turn them on.</td></tr>
+        <tr><td>Per-user request counters</td><td>To prevent abuse. Deleted after 10 minutes.</td></tr>
+        <tr><td>Server technical logs (e.g. IP address and access time)</td><td>Security and troubleshooting. Kept by the server provider for a limited time.</td></tr>
+      </tbody>
+    </table>
+
+    <p><strong>On your phone only</strong> (never sent to the server): your chosen theme and language, your notification preference and, if you use AI, the provider, model and your API key. The key is stored encrypted in Android's secure storage.</p>
+
+    <p>The app does <strong>not</strong> ask for your name, location, contacts or any other data, and it contains no ads, analytics or tracking tools.</p>
+
+    <h2>3. Artificial intelligence (optional)</h2>
+    <p>If you set up an AI (for example OpenRouter, Anthropic, OpenAI, Google Gemini or Groq), the app sends <strong>directly from your phone</strong> to that provider, with your own key and account, the titles you have rated with their scores and the list of candidate titles. Your email and account identifier are never sent. That transfer is governed by the privacy policy of the provider you choose. If you do not set up an AI, nothing is sent to these services.</p>
+
+    <h2>4. Legal basis</h2>
+    <ul>
+      <li><strong>Performance of the service you request</strong> (GDPR art. 6.1.b): account, ratings, recommendations, lists and in-app alerts.</li>
+      <li><strong>Consent</strong> (art. 6.1.a): phone notifications and use of AI. You can withdraw it at any time in Settings.</li>
+      <li><strong>Legitimate interest</strong> (art. 6.1.f): technical logs and request limits to keep the service secure.</li>
+    </ul>
+    <p>Recommendations are computed automatically from your ratings, but they produce no legal or similarly significant effects on you.</p>
+
+    <h2>5. Service providers</h2>
+    <ul>
+      <li><strong>Supabase</strong> (Supabase Inc.): server, database, sign-in and sending of the sign-in email. Stores the data in the table above.</li>
+      <li><strong>Google Firebase Cloud Messaging</strong> (Google): delivery of phone notifications, only if you turn them on.</li>
+      <li><strong>TMDB</strong> (The Movie Database): posters and images are downloaded directly from its servers, so they see your phone's IP address, as with any image on the internet. Searches and title details are requested by the app's server, without your data.</li>
+      <li><strong>OMDb</strong>: IMDb, Rotten Tomatoes and Metacritic ratings, requested by the app's server without your data.</li>
+    </ul>
+    <p>Some of these providers are in the United States or may process data there. Such transfers rely on the mechanisms provided by the GDPR, such as the EU-US Data Privacy Framework or the standard contractual clauses offered by those providers.</p>
+
+    <h2>6. How long data is kept</h2>
+    <p>For as long as you have an account. If you delete it, all associated data is erased at that moment, except for the provider's backups, which are overwritten in their normal cycle, and technical logs, which expire on their own. Notification identifiers are deleted when you sign out, turn alerts off, or when they stop being valid.</p>
+
+    <h2>7. Your rights</h2>
+    <p>You can access, rectify and erase your data, object to or restrict its processing, and request its portability.</p>
+    <ul>
+      <li><strong>Delete your account and all your data:</strong> in the app, My account → Delete my account. You can also ask by email: <a href="delete-account.html">how to delete your account</a>.</li>
+      <li><strong>Delete only your history</strong> (ratings, dismissals and tastes): My account → Clear my history.</li>
+      <li>For any other right, write to the contact email from your account's address.</li>
+    </ul>
+    <p>If you believe your rights have not been respected, you can complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es/">AEPD</a>) or the authority in your country.</p>
+
+    <h2>8. Children</h2>
+    <p>The app is not intended for children under 14, who should not use it without their parents' or guardians' consent.</p>
+
+    <h2>9. Security</h2>
+    <p>Communications are encrypted (HTTPS). In the database, each user can only read and change their own data. The service's private keys are not in the app. Your AI key never leaves your phone except to the provider you choose.</p>
+
+    <h2>10. Changes</h2>
+    <p>If this policy changes, the new version will be published here with a new date. Important changes will also be announced in the app.</p>
+  </main>
+  <footer class="muted"><a href="./">Home</a> · <a href="delete-account.html">Delete your account</a></footer>
+</body>
+</html>

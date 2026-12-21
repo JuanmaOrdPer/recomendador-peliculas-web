@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Recomendador</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" hreflang="en" href="en/privacy.html">
+</head>
+<body>
+  <header>
+    <a href="./">Recomendador</a>
+    <a href="en/privacy.html" lang="en" hreflang="en">English</a>
+  </header>
+  <main>
+    <h1>Política de privacidad</h1>
+    <p class="muted">Última actualización: 21 de diciembre de 2026</p>
+
+    <p>Esta política explica qué datos trata la app <strong>Recomendador de películas y series</strong> para Android (en adelante, «la app»), para qué los usa y cómo puedes controlarlos. En resumen: solo se guarda lo necesario para que la app funcione, no hay anuncios ni analítica y tus datos no se venden ni se ceden para publicidad.</p>
+
+    <h2>1. Responsable</h2>
+    <p>El responsable del tratamiento es el desarrollador de la app, una persona física que la ofrece gratis y sin ánimo de lucro (usuario de GitHub <a href="https://github.com/JuanmaOrdPer">JuanmaOrdPer</a>).</p>
+    <p>Contacto para cualquier asunto de privacidad: <strong id="contacto">(correo de contacto pendiente de publicar)</strong>.</p>
+
+    <h2>2. Qué datos se tratan y para qué</h2>
+    <table>
+      <thead><tr><th scope="col">Datos</th><th scope="col">Para qué</th></tr></thead>
+      <tbody>
+        <tr><td>Correo electrónico</td><td>Crear tu cuenta y enviarte el enlace de acceso. No se usa para publicidad ni boletines.</td></tr>
+        <tr><td>País, idioma y plataformas que tienes contratadas</td><td>Mostrar dónde ver cada título en tu país y priorizar lo que está en tus plataformas.</td></tr>
+        <tr><td>Notas (1 a 10), «me gusta», títulos descartados, gustos de géneros y dirección indicados en la encuesta inicial</td><td>Calcular tus recomendaciones.</td></tr>
+        <tr><td>Lista de pendientes y series que sigues</td><td>Guardar tu lista y avisarte de cambios.</td></tr>
+        <tr><td>Estado de disponibilidad de tus pendientes e historial de avisos</td><td>Detectar cuándo un pendiente llega a tus plataformas o deja de estar, o cuándo empieza una temporada nueva, sin repetir avisos.</td></tr>
+        <tr><td>Identificador de notificaciones del móvil (token de Firebase Cloud Messaging)</td><td>Enviarte esos avisos como notificación, solo si lo activas.</td></tr>
+        <tr><td>Contadores de peticiones por usuario</td><td>Evitar abusos del servicio. Se borran a los 10 minutos.</td></tr>
+        <tr><td>Registros técnicos del servidor (por ejemplo, dirección IP y hora de acceso)</td><td>Seguridad y resolución de fallos. Los guarda el proveedor del servidor durante un tiempo limitado.</td></tr>
+      </tbody>
+    </table>
+
+    <p><strong>Solo en tu móvil</strong> (nunca se envían al servidor): el tema y el idioma elegidos, tu preferencia de notificaciones y, si usas la IA, el proveedor, el modelo y tu clave de API. La clave se guarda cifrada con el almacén seguro de Android.</p>
+
+    <p>La app <strong>no</strong> pide tu nombre, tu ubicación, tus contactos ni ningún otro dato, y no incluye anuncios ni herramientas de analítica o seguimiento.</p>
+
+    <h2>3. Inteligencia artificial (opcional)</h2>
+    <p>Si configuras una IA (por ejemplo, OpenRouter, Anthropic, OpenAI, Google Gemini o Groq), la app envía <strong>directamente desde tu móvil</strong> a ese proveedor, con tu propia clave y tu propia cuenta: títulos que has puntuado con su nota y la lista de títulos candidatos. Nunca se envían tu correo ni el identificador de tu cuenta. Ese envío se rige por la política de privacidad del proveedor que elijas. Si no configuras ninguna IA, no se envía nada a estos servicios.</p>
+
+    <h2>4. Base legal</h2>
+    <ul>
+      <li><strong>Ejecución del servicio que pides</strong> (art. 6.1.b del RGPD): cuenta, notas, recomendaciones, listas y avisos dentro de la app.</li>
+      <li><strong>Consentimiento</strong> (art. 6.1.a): notificaciones en el móvil y uso de la IA. Puedes retirarlo en cualquier momento desde Ajustes.</li>
+      <li><strong>Interés legítimo</strong> (art. 6.1.f): registros técnicos y límites de peticiones para mantener el servicio seguro.</li>
+    </ul>
+    <p>Las recomendaciones se calculan de forma automática a partir de tus notas, pero no producen efectos jurídicos ni te afectan de forma significativa.</p>
+
+    <h2>5. Proveedores que intervienen</h2>
+    <ul>
+      <li><strong>Supabase</strong> (Supabase Inc.): servidor, base de datos, inicio de sesión y envío del correo de acceso. Guarda los datos de la tabla anterior.</li>
+      <li><strong>Google Firebase Cloud Messaging</strong> (Google): entrega de notificaciones al móvil, solo si las activas.</li>
+      <li><strong>TMDB</strong> (The Movie Database): las carátulas e imágenes se descargan directamente desde sus servidores, por lo que estos ven la dirección IP de tu móvil, como con cualquier imagen de internet. Las búsquedas y fichas las pide el servidor de la app, sin datos tuyos.</li>
+      <li><strong>OMDb</strong>: notas de IMDb, Rotten Tomatoes y Metacritic. Las consulta el servidor de la app, sin datos tuyos.</li>
+    </ul>
+    <p>Algunos de estos proveedores están en Estados Unidos o pueden tratar datos allí. Las transferencias se amparan en los mecanismos previstos por el RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo que ofrecen esos proveedores.</p>
+
+    <h2>6. Cuánto tiempo se guardan</h2>
+    <p>Mientras tengas cuenta. Si la borras, todos los datos asociados se eliminan en ese momento, salvo las copias de seguridad del proveedor, que se sobrescriben en su ciclo habitual, y los registros técnicos, que caducan solos. Los identificadores de notificaciones se borran al cerrar sesión, al desactivar los avisos o cuando dejan de ser válidos.</p>
+
+    <h2>7. Tus derechos</h2>
+    <p>Puedes acceder a tus datos, rectificarlos, borrarlos, oponerte a su tratamiento, pedir que se limite y solicitar su portabilidad.</p>
+    <ul>
+      <li><strong>Borrar tu cuenta y todos tus datos:</strong> desde la app, en Mi cuenta → Eliminar mi cuenta. También puedes pedirlo por correo: <a href="borrar-cuenta.html">cómo borrar tu cuenta</a>.</li>
+      <li><strong>Borrar solo tu historial</strong> (notas, descartes y gustos): Mi cuenta → Borrar mi historial.</li>
+      <li>Para el resto de derechos, escribe al correo de contacto desde la dirección de tu cuenta.</li>
+    </ul>
+    <p>Si crees que no se han respetado tus derechos, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
+
+    <h2>8. Menores</h2>
+    <p>La app no está dirigida a menores de 14 años, y no deben usarla sin el consentimiento de sus padres o tutores.</p>
+
+    <h2>9. Seguridad</h2>
+    <p>Las comunicaciones van cifradas (HTTPS). En la base de datos, cada usuario solo puede leer y modificar sus propios datos. Las claves privadas del servicio no están en la app. Tu clave de IA no sale de tu móvil salvo hacia el proveedor que elijas.</p>
+
+    <h2>10. Cambios</h2>
+    <p>Si esta política cambia, se publicará aquí con una nueva fecha. Si el cambio es importante, se avisará también en la app.</p>
+  </main>
+  <footer class="muted"><a href="./">Inicio</a> · <a href="borrar-cuenta.html">Borrar tu cuenta</a></footer>
+</body>
+</html>
