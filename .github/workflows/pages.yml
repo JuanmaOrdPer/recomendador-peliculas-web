@@ -1,0 +1,65 @@
+name: Publicar la web
+
+# Publica la web en GitHub Pages junto con el APK de la última versión en
+# descargas/recomendador.apk. Así la descarga sale del mismo dominio que la
+# web (sin redirecciones a GitHub, que algunos navegadores del móvil
+# bloquean) y el APK no se guarda en git: solo va en lo publicado.
+#
+# Requisito (una vez): Settings → Pages → Source: "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]   # cada APK nueva (la crea "Generar APK")
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d  # v6.0.0
+      - name: Montar la web con el APK de la última versión
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          mkdir -p _site/descargas
+          cp -r index.html privacidad.html condiciones.html borrar-cuenta.html \
+            style.css descarga.js img en _site/
+          rel="$(gh api "repos/$REPO/releases/latest")"
+          tag="$(jq -r .tag_name <<<"$rel")"
+          id="$(jq -r '[.assets[] | select(.name | endswith(".apk"))][0].id // empty' <<<"$rel")"
+          if [ -z "$id" ]; then echo "::error::La última versión ($tag) no tiene APK"; exit 1; fi
+          gh api -H "Accept: application/octet-stream" \
+            "repos/$REPO/releases/assets/$id" > _site/descargas/recomendador.apk
+          # Comprobación mínima: un APK es un ZIP (empieza por "PK").
+          if [ "$(head -c2 _site/descargas/recomendador.apk)" != "PK" ]; then
+            echo "::error::El archivo descargado no es un APK"; exit 1
+          fi
+          size="$(stat -c %s _site/descargas/recomendador.apk)"
+          sha="$(sha256sum _site/descargas/recomendador.apk | cut -d' ' -f1)"
+          jq -n --arg v "${tag#apk-}" --argjson s "$size" --arg h "$sha" \
+            '{version: $v, size: $s, sha256: $h}' > _site/descargas/version.json
+          cat _site/descargas/version.json
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1

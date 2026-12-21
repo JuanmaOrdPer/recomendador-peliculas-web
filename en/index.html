@@ -29,10 +29,11 @@
     <h1>Movie and series recommender</h1>
     <p>Rate what you have watched and the app recommends what to watch next, which service has it and whether it is included in your subscription, for rent or to buy. It is free, has no ads and does not sell your data.</p>
 
-    <form id="descarga" class="descarga" data-preparando="Preparing the download…" data-empieza="Downloading {nombre}. If it does not start, check your browser's downloads." data-fallo="The direct download could not be prepared: opening the releases page…">
+    <form id="descarga" class="descarga" data-base="../" data-preparando="Preparing the download…" data-empieza="Downloading {nombre}. If it does not start, check your browser's downloads." data-fallo="The direct download could not be prepared: opening the releases page…">
       <label><input type="checkbox" required> <span>I have read and accept the <a href="terms.html">terms of use</a> and the <a href="privacy.html">privacy policy</a>.</span></label>
       <label><input type="checkbox" required> <span>I am 14 or older.</span></label>
-      <button class="button" type="submit" disabled>Download for Android</button>
+      <a class="button descargar" href="../descargas/recomendador.apk" download="recomendador.apk" type="application/vnd.android.package-archive" aria-disabled="true" role="button">Download for Android</a>
+      <p class="version muted" hidden data-plantilla="Version {v} · {mb} MB"></p>
       <p class="estado muted" role="status" aria-live="polite"></p>
       <p class="ayuda muted" hidden>Stuck at 100%? Open your <strong>browser downloads</strong> and tap the file. If you opened this page from WhatsApp or another app, open it in the browser (⋮ menu → “Open in…”) and download from there.</p>
       <noscript><p>JavaScript is turned off in your browser. If you accept the <a href="terms.html">terms of use</a>, you can download it from the <a href="https://github.com/JuanmaOrdPer/recomendador-peliculas-web/releases/latest">releases page</a>.</p></noscript>
