@@ -53,17 +53,17 @@
       </tbody>
     </table>
 
-    <p><strong>Solo en tu móvil</strong> (nunca se envían al servidor): el tema y el idioma, tu preferencia de notificaciones y la IA que has elegido. Con tu propia clave de IA también se guardan el proveedor, el modelo y la clave, esta última cifrada con el almacén seguro de Android.</p>
+    <p><strong>Solo en tu móvil</strong> (nunca se envían al servidor): el tema y el idioma, tu preferencia de notificaciones y si tienes la IA activada. Con tu propia clave de IA también se guardan el proveedor, el modelo y la clave, esta última cifrada con el almacén seguro de Android.</p>
     <p>La app <strong>no</strong> pide tu nombre (si entras con Google, Google lo comparte, pero no se usa), tu ubicación ni tus contactos, y no incluye anuncios ni herramientas de analítica o seguimiento.</p>
     <p>Los datos de películas y series que la app guarda temporalmente en su servidor (fichas, carátulas, plataformas, notas) son públicos y no son datos tuyos. Se renuevan solos y se borran a los 150 días como mucho.</p>
 
     <h2 id="ia">3. Inteligencia artificial (opcional)</h2>
-    <p>La IA viene desactivada. Solo si eliges una, se le envía lo justo para que ordene y explique tus recomendaciones: los títulos que has puntuado (con su nota) y, si los tienes de versiones anteriores, los de «me gusta» y «no me gusta», tus géneros favoritos y la lista de títulos candidatos. De cada título solo se envían el nombre, el año y los géneros tomados de <strong>Wikidata</strong> (datos públicos), no de TMDB. <strong>Nunca</strong> se envían tu correo ni el identificador de tu cuenta. Hay dos formas de usarla:</p>
+    <p>La IA viene desactivada. Solo si la activas, se le envía lo justo para que ordene y explique tus recomendaciones: los títulos que has puntuado (con su nota) y, si los tienes de versiones anteriores, los de «me gusta» y «no me gusta», tus géneros favoritos y la lista de títulos candidatos. De cada título solo se envían el nombre, el año y los géneros tomados de <strong>Wikidata</strong> (datos públicos), no de TMDB. <strong>Nunca</strong> se envían tu correo ni el identificador de tu cuenta. Hay dos formas de usarla:</p>
     <ul>
-      <li><strong>IA gratuita:</strong> el servidor de la app hace el envío, con la cuenta del proyecto, a <strong>Groq</strong> (Groq Inc., EE. UU.) o a <strong>OpenRouter</strong> (OpenRouter Inc., EE. UU.), según la que elijas. Si la elegida no responde, el servidor prueba con otra de las gratuitas, que puede ser del otro proveedor; tu elección no cambia y la app te dice cuál respondió. OpenRouter reenvía los datos a un proveedor de modelos gratuitos que <strong>puede guardarlos para mejorar sus modelos</strong>. Cada usuario tiene un máximo de recomendaciones con IA al día.</li>
+      <li><strong>IA gratuita:</strong> el servidor de la app hace el envío, con la cuenta del proyecto, a <strong>Groq</strong> (Groq Inc., EE. UU.) o a <strong>OpenRouter</strong> (OpenRouter Inc., EE. UU.), según cuál esté disponible: la elige la app, y si una no responde o agota su cupo prueba con otra, que puede ser del otro proveedor. La app te dice cuál respondió. OpenRouter reenvía los datos a un proveedor de modelos gratuitos que <strong>puede guardarlos para mejorar sus modelos</strong>. Cada usuario tiene un máximo de recomendaciones con IA al día.</li>
       <li><strong>Tu propia clave</strong> (en las opciones de desarrollador): la app envía esos datos <strong>directamente desde tu móvil</strong> al proveedor que configures (por ejemplo, OpenRouter, Anthropic, OpenAI, Google Gemini o Groq), con tu clave y tu cuenta. Ese envío se rige por la política de privacidad de ese proveedor.</li>
     </ul>
-    <p>Puedes dejar de usar la IA en cualquier momento desde Ajustes. Si no eliges ninguna, no se envía nada a estos servicios.</p>
+    <p>Puedes dejar de usar la IA en cualquier momento desde Ajustes. Si no la activas, no se envía nada a estos servicios.</p>
 
     <h2 id="comunidad">4. Recomendaciones de la comunidad (opcional)</h2>
     <p>Es la sección «A otros con tus gustos también les gustó». <strong>Viene apagada.</strong> Solo funciona si la enciendes tú: con la casilla opcional (desmarcada) de la pantalla de bienvenida o en Ajustes. No hace falta para usar la app, y solo la reciben quienes también comparten.</p>
@@ -93,7 +93,7 @@
       <li><strong>Google</strong> (Google Ireland Ltd.): solo si eliges «Continuar con Google». Comprueba quién eres y comparte con la app tu correo, tu nombre y tu foto de perfil; Google sabe así que usas la app.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, Francia): envía el correo con el enlace de acceso. Recibe tu dirección de correo y ese mensaje.</li>
       <li><strong>Google Firebase Cloud Messaging</strong> (Google): entrega las notificaciones al móvil, solo si las activas.</li>
-      <li><strong>Groq</strong> y <strong>OpenRouter</strong>: la IA gratuita, solo si la eliges (ver apartado 3).</li>
+      <li><strong>Groq</strong> y <strong>OpenRouter</strong>: la IA gratuita, solo si la activas (ver apartado 3).</li>
       <li><strong>GitHub</strong> (GitHub Inc.): aloja esta web y las descargas. Al abrirse, la app le pregunta a GitHub si hay una versión nueva. La consulta no lleva datos tuyos, aunque GitHub ve la dirección IP del móvil.</li>
       <li><strong>TMDB</strong> (The Movie Database): el móvil descarga las carátulas e imágenes directamente de sus servidores, que ven tu dirección IP, como con cualquier imagen de internet. Las búsquedas y fichas las pide el servidor de la app, sin datos tuyos.</li>
       <li><strong>OMDb</strong> y <strong>Wikidata</strong>: notas y premios. Los consulta el servidor de la app, sin datos tuyos.</li>

@@ -53,17 +53,17 @@
       </tbody>
     </table>
 
-    <p><strong>Only on your phone</strong> (never sent to the server): theme and language, your notification preference and the AI you chose. With your own AI key, the provider, the model and the key are also stored, the key encrypted with Android's secure storage.</p>
+    <p><strong>Only on your phone</strong> (never sent to the server): theme and language, your notification preference and whether AI is turned on. With your own AI key, the provider, the model and the key are also stored, the key encrypted with Android's secure storage.</p>
     <p>The app does <strong>not</strong> ask for your name (if you sign in with Google, Google shares it, but it is not used), location or contacts, and has no ads or analytics or tracking tools.</p>
     <p>The movie and series data the app keeps temporarily on its server (titles, posters, services, ratings) is public and is not your data. It refreshes itself and is deleted after 150 days at most.</p>
 
     <h2 id="ai">3. Artificial intelligence (optional)</h2>
-    <p>The AI is off by default. Only if you choose one is it sent what it needs to rank and explain your recommendations: the titles you rated (with their rating) and, if you have them from older versions, your likes and dislikes, your favourite genres and the list of candidate titles. For each title only the name, year and genres taken from <strong>Wikidata</strong> (public data) are sent, not TMDB data. Your email and account identifier are <strong>never</strong> sent. There are two ways to use it:</p>
+    <p>The AI is off by default. Only if you turn it on is it sent what it needs to rank and explain your recommendations: the titles you rated (with their rating) and, if you have them from older versions, your likes and dislikes, your favourite genres and the list of candidate titles. For each title only the name, year and genres taken from <strong>Wikidata</strong> (public data) are sent, not TMDB data. Your email and account identifier are <strong>never</strong> sent. There are two ways to use it:</p>
     <ul>
-      <li><strong>Free AI:</strong> the app's server sends the data, with the project's account, to <strong>Groq</strong> (Groq Inc., USA) or <strong>OpenRouter</strong> (OpenRouter Inc., USA), whichever you choose. If your choice does not respond, the server tries another free one, which may be from the other provider; your choice does not change and the app tells you which one responded. OpenRouter forwards the data to a provider of free models that <strong>may keep it to improve its models</strong>. Each user has a daily maximum of AI recommendations.</li>
+      <li><strong>Free AI:</strong> the app's server sends the data, with the project's account, to <strong>Groq</strong> (Groq Inc., USA) or <strong>OpenRouter</strong> (OpenRouter Inc., USA), whichever is available: the app picks it, and if one does not respond or runs out of quota it tries another, which may be from the other provider. The app tells you which one responded. OpenRouter forwards the data to a provider of free models that <strong>may keep it to improve its models</strong>. Each user has a daily maximum of AI recommendations.</li>
       <li><strong>Your own key</strong> (in the developer options): the app sends that data <strong>directly from your phone</strong> to the provider you set up (for example OpenRouter, Anthropic, OpenAI, Google Gemini or Groq), with your key and your account. That is governed by that provider's privacy policy.</li>
     </ul>
-    <p>You can stop using the AI at any time in Settings. If you do not choose one, nothing is sent to these services.</p>
+    <p>You can stop using the AI at any time in Settings. If you do not turn it on, nothing is sent to these services.</p>
 
     <h2 id="community">4. Community recommendations (optional)</h2>
     <p>This is the "Others with your taste also liked it" feature. <strong>It is off by default.</strong> It only works if you turn it on yourself: with the optional (unticked) box on the welcome screen or in Settings. It is not needed to use the app, and only people who also share receive it.</p>
@@ -93,7 +93,7 @@
       <li><strong>Google</strong> (Google Ireland Ltd.): only if you choose &#8220;Continue with Google&#8221;. It checks who you are and shares your email, name and profile picture with the app; Google therefore knows you use the app.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, France): sends the sign-in email. Receives your email address and that message.</li>
       <li><strong>Google Firebase Cloud Messaging</strong> (Google): delivers notifications to the phone, only if you turn them on.</li>
-      <li><strong>Groq</strong> and <strong>OpenRouter</strong>: the free AI, only if you choose it (see section 3).</li>
+      <li><strong>Groq</strong> and <strong>OpenRouter</strong>: the free AI, only if you turn it on (see section 3).</li>
       <li><strong>GitHub</strong> (GitHub Inc.): hosts this website and the downloads. When it opens, the app asks GitHub whether there is a new version. The request carries none of your data, although GitHub sees the phone's IP address.</li>
       <li><strong>TMDB</strong> (The Movie Database): the phone downloads posters and images directly from its servers, which see your IP address, as with any image on the internet. Searches and title details are requested by the app's server, with none of your data.</li>
       <li><strong>OMDb</strong> and <strong>Wikidata</strong>: ratings and awards. Queried by the app's server, with none of your data.</li>
