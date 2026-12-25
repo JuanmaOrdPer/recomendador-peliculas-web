@@ -1,19 +1,27 @@
-/* Estilo común: legible, accesible, con modo oscuro según el sistema. */
+/* Los colores de la app (lib/core/theme.dart): crema, casi negro y turquesa,
+   con modo oscuro según el sistema. El turquesa sobre crema no se lee como
+   texto: en claro los enlaces van en casi negro y el turquesa solo rellena;
+   dentro de los bloques oscuros sí es texto. */
 :root {
   color-scheme: light dark;
-  --fg: #1c1b1f;
-  --bg: #fffbfe;
-  --muted: #5f5b63;
-  --accent: #b71c1c;
-  --card: #f5eff4;
+  --fg: #151515;
+  --bg: #eee3cc;
+  --muted: #4f4b42;
+  --accent: #00c2b5;
+  --on-accent: #151515;
+  --link: #151515;
+  --line: #cbbf9f;
+  --block: #151515;
+  --on-block: #eee3cc;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --fg: #e6e1e5;
-    --bg: #141218;
-    --muted: #b4adb7;
-    --accent: #ffb4a9;
-    --card: #211f26;
+    --fg: #eee3cc;
+    --bg: #151515;
+    --muted: #cfc6b2;
+    --link: #00c2b5;
+    --line: #4a463d;
+    --block: #262420;
   }
 }
 * { box-sizing: border-box; }
@@ -28,20 +36,23 @@ header { padding-top: 1.5rem; display: flex; justify-content: space-between; gap
 header a { font-weight: 600; }
 h1 { font-size: 1.9rem; line-height: 1.25; margin: 1.5rem 0 .5rem; }
 h2 { font-size: 1.3rem; margin-top: 2rem; }
-a { color: var(--accent); }
-a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+a { color: var(--link); }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
 .muted { color: var(--muted); }
-.card { background: var(--card); border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+.card, form.descarga {
+  background: var(--block); color: var(--on-block);
+  --link: var(--accent); --muted: #cfc6b2;
+  border-radius: 16px; padding: 1rem 1.25rem; margin: 1rem 0;
+}
 .button {
   display: inline-block; min-height: 48px; padding: .75rem 1.5rem; border-radius: 999px;
-  background: var(--accent); color: var(--bg); font-weight: 700; text-decoration: none;
+  background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none;
 }
 code { font-size: .95em; overflow-wrap: anywhere; }
 table { border-collapse: collapse; width: 100%; }
-th, td { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid var(--card); }
+th, td { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid var(--line); }
 footer { padding: 2rem 1.25rem 3rem; font-size: .95rem; }
-img.shot { width: 100%; height: auto; max-width: 20rem; border-radius: 12px; display: block; margin: 1rem auto; }
-form.descarga { background: var(--card); border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+img.shot { width: 100%; height: auto; max-width: 20rem; border-radius: 16px; display: block; margin: 1rem auto; }
 form.descarga label { display: flex; gap: .6rem; align-items: flex-start; margin: .5rem 0; cursor: pointer; }
 form.descarga input[type=checkbox] { width: 1.35rem; height: 1.35rem; margin-top: .15rem; flex: none; accent-color: var(--accent); }
 button.button { border: 0; font: inherit; font-weight: 700; cursor: pointer; margin-top: .5rem; }
